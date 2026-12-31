@@ -47,6 +47,8 @@ minecraft {
 repositories {
     flatDir { dirs 'libs' }
     maven { url = 'https://www.cursemaven.com' }
+    // before the forge maven that ForgeGradle adds, which is often slow or down
+    mavenCentral()
 }
 
 dependencies {
